@@ -1,0 +1,17 @@
+{
+  "name": "Neon Racers",
+  "slug": "neon-racers",
+  "version": "1.0.0",
+  "category": "games",
+  "price": "1.99",
+  "description": "High-octane neon retro 3D arcade racer with procedural neon starfields, particle explosions, and retro synthwave audio. Full standalone native Android app.",
+  "distribution": "private_release_gated",
+  "releaseTag": "v1.0.0",
+  "binaryName": "neon-racers.apk",
+  "payoutWallet": "0x71C8F7e8A5B9E881D23f03b544b61B1B898e4e89",
+  "screenshots": [
+    "screenshots/1.png",
+    "screenshots/2.png"
+  ],
+  "ownerEmailSha256": "d260a27a61f2ae583b08298bd26d154d4514209e78585a48dd5b1eff8a7c5eee"
+}
